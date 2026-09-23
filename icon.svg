@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgSquare" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1035"/>
+      <stop offset="100%" stop-color="#2e1065"/>
+    </linearGradient>
+    <linearGradient id="sqFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9333ea"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <filter id="sqGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="16" flood-color="#a855f7" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bgSquare)"/>
+
+  <!-- Outer 3x3 Grid Matrix -->
+  <g filter="url(#sqGlow)" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Big bounding square (3x3) -->
+    <rect x="96" y="96" width="320" height="320" rx="24" fill="rgba(147, 51, 234, 0.08)" stroke="#c084fc" stroke-width="16"/>
+
+    <!-- 3x3 Grid partition lines -->
+    <line x1="202" y1="96" x2="202" y2="416" stroke="#9333ea" stroke-width="10"/>
+    <line x1="310" y1="96" x2="310" y2="416" stroke="#9333ea" stroke-width="10"/>
+    <line x1="96" y1="202" x2="416" y2="202" stroke="#9333ea" stroke-width="10"/>
+    <line x1="96" y1="310" x2="416" y2="310" stroke="#9333ea" stroke-width="10"/>
+
+    <!-- Highlighted Active 2x2 Target Square -->
+    <rect x="96" y="96" width="214" height="214" rx="16" fill="rgba(192, 132, 252, 0.22)" stroke="#f472b6" stroke-width="12"/>
+
+    <!-- Centered 1x1 focal point square with rotation -->
+    <rect x="231" y="231" width="50" height="50" rx="8" fill="url(#sqFill)"/>
+  </g>
+</svg>
